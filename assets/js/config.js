@@ -22,7 +22,7 @@ window.siteConfig = {
   },
 
   intro: {
-    title: "Voce é a minha pessoa favorita",
+    title: "Você é a minha pessoa favorita",
     text:
       "Este site é o nosso cantinho digital: um lugar para guardar fotos, lembrancas, frases bonitas e tudo aquilo que faz o meu coracao sorrir quando penso em voce."
   },
@@ -69,12 +69,12 @@ window.siteConfig = {
     {
       date: "11/02/2026",
       title: "Nosso comeco",
-      text: "Como falar disso? Esse dia acho que foi onde tudo começou realmente e nem eu imaginava o que me esperava após isso."
+      text: "Como falar disso? Esse dia acho que foi onde tudo começou realmente e nem eu imaginava o que nos esperava após isso."
     },
     {
       date: "Primeiro encontro - 22/02/2026",
       title: "Um dia que eu quero reviver para sempre",
-      text: "Lembra de quando fomos assistir a empregada? Demos o maior rolê no shopping, só nós dois, nos aventuramos na americanas e nem comemos a pipoca kkkkkk."
+      text: "Lembra de quando fomos ao cinema pela primeira vez? Demos o maior rolê no shopping, só nós dois, nos aventuramos na americanas e nem comemos a pipoca kkkkkk."
     },
     {
       date: "Primeira foto favorita",
@@ -98,86 +98,86 @@ window.siteConfig = {
     items: [
       {
         file: "assets/photos/foto-01.jpg",
-        title: "",
+        title: "Me deixa jogar",
         hint: "",
         badge: "",
         size: "hero"
       },
       {
         file: "assets/photos/foto-02.jpg",
-        title: "",
+        title: "Me pegou desprevenido",
         hint: "",
-        badge: "Foto 02",
+        badge: "",
         size: "tall"
       },
       {
         file: "assets/photos/foto-03.jpg",
-        title: "",
+        title: "Toda fofa",
         hint: "",
-        badge: "Foto 03",
+        badge: "",
         size: "default"
       },
       {
         file: "assets/photos/foto-04.jpg",
-        title: "",
+        title: "Nosso primeiro encontro no coiso de pegar bichinho",
         hint: "",
-        badge: "Foto 04",
+        badge: "",
         size: "wide"
       },
       {
         file: "assets/photos/foto-05.jpg",
-        title: "",
+        title: "Comer depois do filme né, fome não passaremos",
         hint: "",
-        badge: "Foto 05",
+        badge: "",
         size: "default"
       },
       {
         file: "assets/photos/foto-06.jpg",
-        title: "",
+        title: "A coquinha ali arrasando",
         hint: "",
-        badge: "Foto 06",
+        badge: "",
         size: "tall"
       },
       {
         file: "assets/photos/foto-07.jpg",
         title: "",
         hint: "",
-        badge: "Foto 07",
+        badge: "",
         size: "default"
       },
       {
         file: "assets/photos/foto-08.jpg",
         title: "",
         hint: "",
-        badge: "Foto 08",
+        badge: "",
         size: "hero"
       },
       {
         file: "assets/photos/foto-09.jpg",
-        title: "",
+        title: "O flash nem deixando meus olhos aparecerem",
         hint: "",
-        badge: "Foto 09",
+        badge: "",
         size: "default"
       },
       {
         file: "assets/photos/foto-10.jpg",
-        title: "",
+        title: "Dois testudos",
         hint: "",
-        badge: "Foto 10",
+        badge: "",
         size: "wide"
       },
       {
         file: "assets/photos/foto-11.jpg",
-        title: "",
+        title: "Faculdade e suas fotos",
         hint: "",
-        badge: "Foto 11",
+        badge: "",
         size: "default"
       },
       {
         file: "assets/photos/foto-12.jpg",
-        title: "",
+        title: "Distraidasso",
         hint: "",
-        badge: "Foto 12",
+        badge: "",
         size: "tall"
       }
     ]

@@ -77,22 +77,22 @@
       elements.heroSubtitle,
       getValue(
         hero.subtitle,
-        "E cada segundo ao seu lado so confirma que o meu lugar favorito no mundo e perto de voce."
+        "E cada segundo ao seu lado só confirma que o meu lugar favorito no mundo é perto de você."
       )
     );
-    setText(elements.heroSignature, getValue(hero.signature, "Feito com amor por [Seu nome]"));
-    setText(elements.introTitle, getValue(intro.title, "Voce e a minha pessoa favorita"));
+    setText(elements.heroSignature, getValue(hero.signature, "Feito com amor por Thiago"));
+    setText(elements.introTitle, getValue(intro.title, "Você é a minha pessoa favorita"));
     setText(
       elements.introText,
       getValue(
         intro.text,
-        "Este site e um cantinho para guardar memorias, fotos, frases e tudo aquilo que faz o meu coracao sorrir quando penso em voce."
+        "Este site é um cantinho para guardar memórias, fotos, frases e tudo aquilo que faz o meu coração sorrir quando penso em você."
       )
     );
     setText(elements.galleryTitle, getValue(gallery.title, "Muitos momentos nossos"));
     setText(
       elements.featuredQuote,
-      getValue(config.quote, "Voce e o meu presente favorito em todos os dias do ano.")
+      getValue(config.quote, "Você e o meu presente favorito em todos os dias do ano.")
     );
     setText(elements.letterTitle, getValue(letter.title, "O que eu sempre vou querer te lembrar"));
     setText(elements.letterGreeting, getValue(letter.greeting, "Meu amor,"));
