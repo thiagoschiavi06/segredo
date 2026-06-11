@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Um site romântico em tema dark, feito para o Dia dos Namorados."
+    />
+    <meta name="theme-color" content="#05070c" />
+    <title>Para o amor da minha vida</title>
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <div class="background-noise" aria-hidden="true"></div>
+    <div class="floating-hearts" aria-hidden="true"></div>
+
+    <header class="hero" id="topo">
+      <div class="container">
+        <nav class="topbar" aria-label="Navegacao principal">
+          <a class="brand" href="#topo" id="brandText">nosso universo</a>
+          <div class="nav-links">
+            <a href="#timeline">Nossa historia</a>
+            <a href="#gallery">Fotos</a>
+            <a href="#letter" class="nav-pill">Carta</a>
+          </div>
+        </nav>
+
+        <div class="hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow" id="badgeText">Dia dos Namorados • Nosso amor</p>
+            <h1 class="hero-title">
+              <span id="heroTitle">Te amo desde</span>
+              <strong id="startDateLabel">29/11/2022</strong>
+            </h1>
+            <p class="hero-subtitle" id="heroSubtitle">
+              E cada segundo ao seu lado so confirma que o meu lugar favorito no mundo e perto de voce.
+            </p>
+
+            <div class="counter-shell" aria-label="Contagem desde o inicio do namoro">
+              <div class="days-card">
+                <span id="daysValue">0000</span>
+                <small>dias com voce</small>
+              </div>
+
+              <div class="time-grid">
+                <article class="time-block">
+                  <span id="hoursValue">00</span>
+                  <small>horas</small>
+                </article>
+                <article class="time-block">
+                  <span id="minutesValue">00</span>
+                  <small>minutos</small>
+                </article>
+                <article class="time-block">
+                  <span id="secondsValue">00</span>
+                  <small>segundos</small>
+                </article>
+              </div>
+            </div>
+
+            <p class="counter-detail" id="counterDetail">
+              Desde 11/02/2026, escrevendo a historia mais bonita da minha vida.
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="#gallery">Ver nossas fotos</a>
+              <a class="button button-secondary" href="#letter">Ler a carta</a>
+            </div>
+
+            <p class="hero-signature" id="heroSignature">Feito com amor por [Seu nome]</p>
+          </div>
+
+          <div class="hero-visual reveal">
+            <div class="hero-collage" id="featuredGallery" aria-label="Destaques da galeria"></div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section intro-section">
+        <div class="container narrow reveal">
+          <p class="section-kicker">Para o amor da minha vida</p>
+          <h2 id="introTitle">Voce e a minha pessoa favorita</h2>
+          <p class="section-text" id="introText">
+            Este site e um cantinho para guardar memórias, fotos, frases e tudo aquilo que faz o meu coracao sorrir quando penso em voce.
+          </p>
+        </div>
+      </section>
+
+      <section class="section reasons-section" id="reasons">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-kicker">Tudo em voce me encanta</p>
+            <h2>Coisas que eu amo em voce</h2>
+            <p class="section-text">
+              Uma colecao de detalhes que fazem voce ser a pessoa mais especial do meu mundo.
+            </p>
+          </div>
+          <div class="reasons-grid" id="reasonsGrid"></div>
+        </div>
+      </section>
+
+      <section class="section timeline-section" id="timeline">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-kicker">Nossa historia</p>
+            <h2>Momentos que fazem o meu coracao sorrir</h2>
+            <p class="section-text">
+
+            </p>
+          </div>
+          <div class="timeline-list" id="timelineList"></div>
+        </div>
+      </section>
+
+      <section class="section gallery-section" id="gallery">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-kicker">Nossa galeria</p>
+            <h2 id="galleryTitle">Muitos momentos nossos</h2>
+          </div>
+          <div class="gallery-grid" id="galleryGrid"></div>
+        </div>
+      </section>
+
+      <section class="section quote-section">
+        <div class="container narrow reveal">
+          <p class="featured-quote" id="featuredQuote">
+            Voce e o meu presente favorito em todos os dias do ano.
+          </p>
+        </div>
+      </section>
+
+      <section class="section letter-section" id="letter">
+        <div class="container">
+          <article class="letter-card reveal">
+            <p class="section-kicker">Uma carta para voce</p>
+            <h2 id="letterTitle">O que eu sempre vou querer te lembrar</h2>
+            <p class="letter-greeting" id="letterGreeting">Meu amor,</p>
+            <div class="letter-paragraphs" id="letterParagraphs"></div>
+            <p class="letter-closing" id="letterClosing">Com todo o meu amor,</p>
+            <strong class="letter-signature" id="letterSignature">Thiago</strong>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <p id="footerNote">Nosso amor, nossa historia, nosso cantinho.</p>
+        <a class="back-to-top" href="#topo">Voltar ao topo</a>
+      </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Visualizacao da foto">
+      <button class="lightbox-close" id="closeLightbox" aria-label="Fechar foto">×</button>
+      <figure class="lightbox-card">
+        <img id="lightboxImage" alt="" />
+        <figcaption class="lightbox-caption">
+          <strong id="lightboxTitle">Foto</strong>
+          <span id="lightboxHint">Toque fora da imagem para fechar.</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <noscript>
+      <div class="noscript-warning">
+        Este site precisa de JavaScript habilitado para mostrar o contador, as galerias e os efeitos visuais.
+      </div>
+    </noscript>
+
+    <script src="assets/js/config.js" defer></script>
+    <script src="assets/js/script.js" defer></script>
+  </body>
+</html>
