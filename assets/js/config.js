@@ -140,14 +140,14 @@ window.siteConfig = {
       },
       {
         file: "assets/photos/foto-07.jpg",
-        title: "",
+        title: "Muito fofos",
         hint: "",
         badge: "",
         size: "default"
       },
       {
         file: "assets/photos/foto-08.jpg",
-        title: "",
+        title: "Busao apenas",
         hint: "",
         badge: "",
         size: "hero"
